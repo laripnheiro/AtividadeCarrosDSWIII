@@ -1,0 +1,8 @@
+[
+  {"modelo":"Toyota Corolla 0km","preco":139900,"imagem":"/public/Imagens/ToyotaCorolla0km.png","descricao":"Sedan médio, econômico, 1.8L"},
+  {"modelo":"Honda Civic 0km","preco":149900,"imagem":"/public/Imagens/HondaCivic0km.png","descricao":"Sedan esportivo, 2.0L"},
+  {"modelo":"VW Polo 0km","preco":89990,"imagem":"/public/Imagens/VWpolo0km.jpg","descricao":"Hatch compacto, seguro"},
+  {"modelo":"Chevrolet Onix 0km","preco":84990,"imagem":"/public/Imagens/HyundaiCreta0km.jpg","descricao":"Hatch popular, econômico"},
+  {"modelo":"Hyundai Creta 0km","preco":119900,"imagem":"/public/Imagens/HyundaiCreta0km.jpg","descricao":"SUV compacto"},
+  {"modelo":"Nissan Kicks 0km","preco":114900,"imagem":"/public/Imagens/NissanKicks0km.png","descricao":"SUV, bom consumo"}
+]

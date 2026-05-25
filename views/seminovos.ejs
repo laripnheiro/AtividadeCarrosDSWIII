@@ -1,0 +1,16 @@
+
+<h2>Seminovos</h2>
+<% seminovos.forEach(function(item){ %>
+<img src="<%= item.imagem %>" alt="<%= item.modelo %>" style="width: 300px; height: auto;">
+<p><%= item.modelo %> - R$ <%= item.preco %></p>
+<p>Ano: <%= item.ano %> | Km: <%= item.km %></p>
+
+<p>Pontos Positivos: <%= item.positivos.join(', ') %></p>
+
+<p>Características: <%= item.features.join(', ') %></p>
+
+<% }) %>
+
+</n>
+</n>
+</n>

@@ -1,0 +1,8 @@
+[
+  {"modelo":"Fiat Argo 1.0","preco":59990,"imagem":"/public/Imagens/FiatArgo10.jpg","notas":"Promoção por tempo limitado"},
+  {"modelo":"VW Gol 1.6","preco":69990,"imagem":"/public/Imagens/VWGol16.jpeg"},
+  {"modelo":"Chevrolet Onix 1.0","preco":74990,"imagem":"/public/Imagens/ChevroletOnix10.jpg"},
+  {"modelo":"Hyundai HB20","preco":72990,"imagem":"/public/Imagens/HyundaiHB20.png"},
+  {"modelo":"Renault Kwid","preco":52990,"imagem":"/public/Imagens/RenaultKwid.jpg"},
+  {"modelo":"Toyota Etios","preco":77990,"imagem":"/public/Imagens/ToyotaEtios.jpg"}
+]

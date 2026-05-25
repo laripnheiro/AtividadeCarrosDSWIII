@@ -1,0 +1,9 @@
+
+[
+  {"modelo":"Ford Ka 2018","preco":39990,"imagem":"/public/Imagens/FordKa2018.jpg","ano":2018,"km":56000,"positivos":["Único dono","Revisado"],"features":["Ar-condicionado","Direção hidráulica"]},
+  {"modelo":"VW Fox 2017","preco":42990,"imagem":"/public/Imagens/VWFox2017.jpg","ano":2017,"km":48000,"positivos":["IPVA pago","Baixo consumo"],"features":["Vidros elétricos","Alarme"]},
+  {"modelo":"Renault Sandero 2019","preco":44990,"imagem":"/public/Imagens/RenaultSandero2019.jpg","ano":2019,"km":42000,"positivos":["Revisões em dia"],"features":["Multimídia","Bancos de couro"]},
+  {"modelo":"Hyundai HB20 2016","preco":37990,"imagem":"/public/Imagens/HyundaiHB202016.jpg","ano":2016,"km":68000,"positivos":["Pneus novos"],"features":["Computador de bordo","Airbag"]},
+  {"modelo":"Chevrolet Prisma 2018","preco":45990,"imagem":"/public/Imagens/ChevroletPrisma2018.jpg","ano":2018,"km":51000,"positivos":["Garantia estendida"],"features":["Sensor de ré","Banco de couro"]},
+  {"modelo":"Fiat Uno 2015","preco":29990,"imagem":"/public/Imagens/FiatUno2015.jpg","ano":2015,"km":89000,"positivos":["Baixa desvalorização"],"features":["Travas elétricas","Alarme"]}
+]

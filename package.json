@@ -1,0 +1,14 @@
+{
+  "nome": "Loja de Carros",
+  "version": "1.0.0",
+  "descricao": "Atividade de node de DSWIII",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "express-ejs-layouts": "^2.5.1"
+  }
+}
